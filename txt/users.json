@@ -1,0 +1,129 @@
+{
+    "users": {
+        "0": {
+            "username": "admin",
+            "full-name": "admin",
+            "password": "$2y$10$RESzdhUuIU3F5jXUH0cbE.TQMjdfrXv1Eb7NAwlMELNhIU6AfPSF.",
+            "email": "admin@gmail.com",
+            "town": "szeged",
+            "address": "admin",
+            "number": "+36205465896",
+            "basket": [],
+            "role": "admin",
+            "coupon": 2
+        },
+        "1": {
+            "username": "r",
+            "full-name": "dfsdvsd",
+            "password": "$2y$10$FhgWzNmqMwzSyF1qwYaEXOrYO6mGGa1HNI2x5aFjn\/WJr.lp30vRS",
+            "email": "dcsd@gmail.com",
+            "town": "szeged",
+            "address": "mksvs u.34",
+            "number": "+36303453246",
+            "basket": [],
+            "role": "user",
+            "coupon": 0
+        },
+        "3": {
+            "username": "feri",
+            "full-name": "dsvdfsv",
+            "password": "$2y$10$awx1NcY4s4.19qt9tBPxtugojV3FFCIZqhZF\/2.iYC4bxRWZEvGc6",
+            "email": "fdvdfv@gg.com",
+            "town": "algyo",
+            "address": "fvadsv u.12",
+            "number": "+36302354325",
+            "basket": [],
+            "role": "user",
+            "coupon": 0
+        },
+        "4": {
+            "username": "zzzzzzz",
+            "full-name": "af ff",
+            "password": "$2y$10$dYCsPq4pG8Jr0.yojvM0POu\/Jj\/8OQy1My\/NC4xRb6FEU5zS\/4fyW",
+            "email": "lalal@gmail.com",
+            "town": "f",
+            "address": "f",
+            "number": "+36123456789",
+            "basket": [],
+            "role": "user",
+            "coupon": 0
+        },
+        "5": {
+            "username": "Zsoltika",
+            "full-name": "Zsolt Zsolt",
+            "password": "$2y$10$zIMsYKzL4TNJX6VZXQ3zPeUm6Aet0oEEC.NTf7nz.8lmGtCALppoK",
+            "email": "zsolt@gmail.com",
+            "town": "Szeged",
+            "address": "Utca utca 5",
+            "number": "+36123456789",
+            "basket": [],
+            "role": "user",
+            "coupon": 0,
+            "country": "<br \/><b>Warning<\/b>:  Undefined array key "
+        },
+        "6": {
+            "username": "ddd",
+            "full-name": "d",
+            "password": "$2y$10$zV1fMShdcASDgdMsSMJXg.fe.tSHxX.VbhjGBoCcnBiKrfsD3eFXm",
+            "email": "lalal@gmai.com",
+            "town": "f",
+            "address": "d",
+            "number": "+36123456789",
+            "basket": [],
+            "role": "user",
+            "coupon": 0
+        },
+        "7": {
+            "username": "Zsoltikaqqq",
+            "full-name": "Zsolt Zsolt",
+            "password": "$2y$10$RT49qziyV6\/6dH7B9Mr5NOQ8RYNKgPcInKRXzKED.AiVP76XOkYei",
+            "email": "zsolt@gmail.com",
+            "country": "d",
+            "town": "d",
+            "address": "d",
+            "number": "+36987654321",
+            "basket": [],
+            "role": "user",
+            "coupon": 0
+        },
+        "8": {
+            "username": "fvdfvdf",
+            "full-name": "dscn",
+            "password": "$2y$10$mOdKfgG\/.djSDUGNWGiP2.MmXxDdBMZQ\/EtvFS7F3qKdtClIaANde",
+            "email": "ndfkncd@jkfbc.com",
+            "country": "Gyordcxy",
+            "town": "athr",
+            "address": "kaka utca",
+            "number": "+30637615343",
+            "basket": [],
+            "role": "user",
+            "coupon": 0
+        },
+        "9": {
+            "username": "zsolti12",
+            "full-name": "adsdsa",
+            "password": "$2y$10$JhIdrATdfmDtl4PTSFxU1ep9UFl\/PNkxFLlvr7nHqt6xJVTheLyMi",
+            "email": "gd@gmail.com",
+            "country": "dadas",
+            "town": "daad",
+            "address": "daaddd",
+            "number": "+36123456789",
+            "basket": [],
+            "role": "user",
+            "coupon": 0
+        },
+        "10": {
+            "username": "jozsi12",
+            "full-name": "dusg",
+            "password": "$2y$10$b4Kjdkt6VUWrCM2HJp7MDOIVpFATyGwForKdsR4PHZdmhEpslmc6q",
+            "email": "dssav@gmIL.COM",
+            "country": "hd",
+            "town": "hf",
+            "address": "hdffs",
+            "number": "+36123456789",
+            "basket": [],
+            "role": "user",
+            "coupon": 0
+        }
+    }
+}
